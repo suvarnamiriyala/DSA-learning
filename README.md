@@ -47,6 +47,7 @@
 | [0383-ransom-note](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0383-ransom-note) |
 | [0709-to-lower-case](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0709-to-lower-case) |
 | [0771-jewels-and-stones](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0771-jewels-and-stones) |
+| [1678-goal-parser-interpretation](https://github.com/suvarnamiriyala/DSA-learning/tree/master/1678-goal-parser-interpretation) |
 ## Two Pointers
 |  |
 | ------- |
