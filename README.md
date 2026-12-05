@@ -34,10 +34,12 @@
 | ------- |
 | [0231-power-of-two](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0342-power-of-four) |
+| [0389-find-the-difference](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0389-find-the-difference) |
 ## Hash Table
 |  |
 | ------- |
 | [0383-ransom-note](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0383-ransom-note) |
+| [0389-find-the-difference](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0389-find-the-difference) |
 | [0771-jewels-and-stones](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0771-jewels-and-stones) |
 ## String
 |  |
@@ -46,6 +48,7 @@
 | [0344-reverse-string](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0345-reverse-vowels-of-a-string) |
 | [0383-ransom-note](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0383-ransom-note) |
+| [0389-find-the-difference](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0389-find-the-difference) |
 | [0709-to-lower-case](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0709-to-lower-case) |
 | [0771-jewels-and-stones](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0771-jewels-and-stones) |
 | [1678-goal-parser-interpretation](https://github.com/suvarnamiriyala/DSA-learning/tree/master/1678-goal-parser-interpretation) |
@@ -59,4 +62,8 @@
 |  |
 | ------- |
 | [0383-ransom-note](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0383-ransom-note) |
+## Sorting
+|  |
+| ------- |
+| [0389-find-the-difference](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0389-find-the-difference) |
 <!---LeetCode Topics End-->
