@@ -43,6 +43,7 @@
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0345-reverse-vowels-of-a-string) |
 | [0383-ransom-note](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0383-ransom-note) |
 | [0709-to-lower-case](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0709-to-lower-case) |
 | [0771-jewels-and-stones](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0771-jewels-and-stones) |
@@ -50,6 +51,7 @@
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0345-reverse-vowels-of-a-string) |
 ## Counting
 |  |
 | ------- |
