@@ -66,4 +66,16 @@
 |  |
 | ------- |
 | [0389-find-the-difference](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0389-find-the-difference) |
+## Array
+|  |
+| ------- |
+| [0999-available-captures-for-rook](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0999-available-captures-for-rook) |
+## Matrix
+|  |
+| ------- |
+| [0999-available-captures-for-rook](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0999-available-captures-for-rook) |
+## Simulation
+|  |
+| ------- |
+| [0999-available-captures-for-rook](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0999-available-captures-for-rook) |
 <!---LeetCode Topics End-->
