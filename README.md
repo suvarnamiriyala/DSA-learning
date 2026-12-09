@@ -9,6 +9,7 @@
 | [0231-power-of-two](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0342-power-of-four) |
+| [0633-sum-of-square-numbers](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0633-sum-of-square-numbers) |
 | [2413-smallest-even-multiple](https://github.com/suvarnamiriyala/DSA-learning/tree/master/2413-smallest-even-multiple) |
 | [2544-alternating-digit-sum](https://github.com/suvarnamiriyala/DSA-learning/tree/master/2544-alternating-digit-sum) |
 | [2652-sum-multiples](https://github.com/suvarnamiriyala/DSA-learning/tree/master/2652-sum-multiples) |
@@ -60,6 +61,7 @@
 | [0125-valid-palindrome](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0345-reverse-vowels-of-a-string) |
+| [0633-sum-of-square-numbers](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0633-sum-of-square-numbers) |
 ## Counting
 |  |
 | ------- |
@@ -80,4 +82,8 @@
 |  |
 | ------- |
 | [0999-available-captures-for-rook](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0999-available-captures-for-rook) |
+## Binary Search
+|  |
+| ------- |
+| [0633-sum-of-square-numbers](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0633-sum-of-square-numbers) |
 <!---LeetCode Topics End-->
