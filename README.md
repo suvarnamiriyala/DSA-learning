@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0070-climbing-stairs) |
+| [0171-excel-sheet-column-number](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0171-excel-sheet-column-number) |
 | [0231-power-of-two](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0342-power-of-four) |
@@ -45,6 +46,7 @@
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0125-valid-palindrome) |
+| [0171-excel-sheet-column-number](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0171-excel-sheet-column-number) |
 | [0344-reverse-string](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0345-reverse-vowels-of-a-string) |
 | [0383-ransom-note](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0383-ransom-note) |
