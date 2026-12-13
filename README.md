@@ -73,6 +73,7 @@
 ## Array
 |  |
 | ------- |
+| [0303-range-sum-query-immutable](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0303-range-sum-query-immutable) |
 | [0999-available-captures-for-rook](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0999-available-captures-for-rook) |
 | [1480-running-sum-of-1d-array](https://github.com/suvarnamiriyala/DSA-learning/tree/master/1480-running-sum-of-1d-array) |
 ## Matrix
@@ -90,5 +91,10 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [0303-range-sum-query-immutable](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0303-range-sum-query-immutable) |
 | [1480-running-sum-of-1d-array](https://github.com/suvarnamiriyala/DSA-learning/tree/master/1480-running-sum-of-1d-array) |
+## Design
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0303-range-sum-query-immutable) |
 <!---LeetCode Topics End-->
