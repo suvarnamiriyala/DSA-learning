@@ -74,6 +74,7 @@
 |  |
 | ------- |
 | [0999-available-captures-for-rook](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0999-available-captures-for-rook) |
+| [1480-running-sum-of-1d-array](https://github.com/suvarnamiriyala/DSA-learning/tree/master/1480-running-sum-of-1d-array) |
 ## Matrix
 |  |
 | ------- |
@@ -86,4 +87,8 @@
 |  |
 | ------- |
 | [0633-sum-of-square-numbers](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0633-sum-of-square-numbers) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/suvarnamiriyala/DSA-learning/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
