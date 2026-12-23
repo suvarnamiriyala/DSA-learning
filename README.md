@@ -53,6 +53,7 @@
 | [0345-reverse-vowels-of-a-string](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0345-reverse-vowels-of-a-string) |
 | [0383-ransom-note](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0389-find-the-difference) |
+| [0680-valid-palindrome-ii](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0680-valid-palindrome-ii) |
 | [0709-to-lower-case](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0709-to-lower-case) |
 | [0771-jewels-and-stones](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0771-jewels-and-stones) |
 | [1678-goal-parser-interpretation](https://github.com/suvarnamiriyala/DSA-learning/tree/master/1678-goal-parser-interpretation) |
@@ -65,6 +66,7 @@
 | [0344-reverse-string](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0345-reverse-vowels-of-a-string) |
 | [0633-sum-of-square-numbers](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0633-sum-of-square-numbers) |
+| [0680-valid-palindrome-ii](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0680-valid-palindrome-ii) |
 ## Counting
 |  |
 | ------- |
@@ -105,4 +107,8 @@
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0303-range-sum-query-immutable) |
+## Greedy
+|  |
+| ------- |
+| [0680-valid-palindrome-ii](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0680-valid-palindrome-ii) |
 <!---LeetCode Topics End-->
