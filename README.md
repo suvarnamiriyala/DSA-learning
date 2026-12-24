@@ -74,6 +74,7 @@
 | [0345-reverse-vowels-of-a-string](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0345-reverse-vowels-of-a-string) |
 | [0633-sum-of-square-numbers](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0633-sum-of-square-numbers) |
 | [0680-valid-palindrome-ii](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0680-valid-palindrome-ii) |
+| [0905-sort-array-by-parity](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0905-sort-array-by-parity) |
 | [0917-reverse-only-letters](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0917-reverse-only-letters) |
 ## Counting
 |  |
@@ -84,6 +85,7 @@
 | ------- |
 | [0015-3sum](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0015-3sum) |
 | [0389-find-the-difference](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0389-find-the-difference) |
+| [0905-sort-array-by-parity](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0905-sort-array-by-parity) |
 ## Array
 |  |
 | ------- |
@@ -94,6 +96,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0303-range-sum-query-immutable) |
+| [0905-sort-array-by-parity](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0905-sort-array-by-parity) |
 | [0999-available-captures-for-rook](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0999-available-captures-for-rook) |
 | [1480-running-sum-of-1d-array](https://github.com/suvarnamiriyala/DSA-learning/tree/master/1480-running-sum-of-1d-array) |
 ## Matrix
