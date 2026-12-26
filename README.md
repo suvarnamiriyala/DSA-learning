@@ -7,6 +7,7 @@
 | [0070-climbing-stairs](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0070-climbing-stairs) |
 | [0171-excel-sheet-column-number](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0171-excel-sheet-column-number) |
 | [0231-power-of-two](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0342-power-of-four) |
 | [0343-integer-break](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0343-integer-break) |
@@ -140,4 +141,8 @@
 |  |
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0459-repeated-substring-pattern) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
