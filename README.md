@@ -49,6 +49,7 @@
 | [0409-longest-palindrome](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0409-longest-palindrome) |
 | [0560-subarray-sum-equals-k](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0560-subarray-sum-equals-k) |
 | [0771-jewels-and-stones](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0771-jewels-and-stones) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0974-subarray-sums-divisible-by-k) |
 ## String
 |  |
 | ------- |
@@ -102,6 +103,7 @@
 | [0303-range-sum-query-immutable](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0303-range-sum-query-immutable) |
 | [0560-subarray-sum-equals-k](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0560-subarray-sum-equals-k) |
 | [0905-sort-array-by-parity](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0905-sort-array-by-parity) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0999-available-captures-for-rook](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0999-available-captures-for-rook) |
 | [1480-running-sum-of-1d-array](https://github.com/suvarnamiriyala/DSA-learning/tree/master/1480-running-sum-of-1d-array) |
 ## Matrix
@@ -122,6 +124,7 @@
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0303-range-sum-query-immutable) |
 | [0560-subarray-sum-equals-k](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0560-subarray-sum-equals-k) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1480-running-sum-of-1d-array](https://github.com/suvarnamiriyala/DSA-learning/tree/master/1480-running-sum-of-1d-array) |
 ## Design
 |  |
