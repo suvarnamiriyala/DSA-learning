@@ -12,6 +12,7 @@
 | [0342-power-of-four](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0342-power-of-four) |
 | [0343-integer-break](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0343-integer-break) |
 | [0633-sum-of-square-numbers](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0633-sum-of-square-numbers) |
+| [1252-cells-with-odd-values-in-a-matrix](https://github.com/suvarnamiriyala/DSA-learning/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [2413-smallest-even-multiple](https://github.com/suvarnamiriyala/DSA-learning/tree/master/2413-smallest-even-multiple) |
 | [2544-alternating-digit-sum](https://github.com/suvarnamiriyala/DSA-learning/tree/master/2544-alternating-digit-sum) |
 | [2652-sum-multiples](https://github.com/suvarnamiriyala/DSA-learning/tree/master/2652-sum-multiples) |
@@ -110,6 +111,7 @@
 | [0905-sort-array-by-parity](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0905-sort-array-by-parity) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0999-available-captures-for-rook](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0999-available-captures-for-rook) |
+| [1252-cells-with-odd-values-in-a-matrix](https://github.com/suvarnamiriyala/DSA-learning/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/suvarnamiriyala/DSA-learning/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1480-running-sum-of-1d-array](https://github.com/suvarnamiriyala/DSA-learning/tree/master/1480-running-sum-of-1d-array) |
 ## Matrix
@@ -125,6 +127,7 @@
 | [0566-reshape-the-matrix](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0566-reshape-the-matrix) |
 | [0832-flipping-an-image](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0832-flipping-an-image) |
 | [0999-available-captures-for-rook](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0999-available-captures-for-rook) |
+| [1252-cells-with-odd-values-in-a-matrix](https://github.com/suvarnamiriyala/DSA-learning/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 ## Binary Search
 |  |
 | ------- |
