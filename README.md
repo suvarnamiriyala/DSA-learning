@@ -112,6 +112,7 @@
 | [0974-subarray-sums-divisible-by-k](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0999-available-captures-for-rook](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0999-available-captures-for-rook) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/suvarnamiriyala/DSA-learning/tree/master/1252-cells-with-odd-values-in-a-matrix) |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/suvarnamiriyala/DSA-learning/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/suvarnamiriyala/DSA-learning/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1480-running-sum-of-1d-array](https://github.com/suvarnamiriyala/DSA-learning/tree/master/1480-running-sum-of-1d-array) |
 ## Matrix
@@ -120,6 +121,7 @@
 | [0566-reshape-the-matrix](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0566-reshape-the-matrix) |
 | [0832-flipping-an-image](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0832-flipping-an-image) |
 | [0999-available-captures-for-rook](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0999-available-captures-for-rook) |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/suvarnamiriyala/DSA-learning/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/suvarnamiriyala/DSA-learning/tree/master/1380-lucky-numbers-in-a-matrix) |
 ## Simulation
 |  |
@@ -133,6 +135,7 @@
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0633-sum-of-square-numbers](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0633-sum-of-square-numbers) |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/suvarnamiriyala/DSA-learning/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 ## Prefix Sum
 |  |
 | ------- |
