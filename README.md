@@ -105,11 +105,13 @@
 | [0905-sort-array-by-parity](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0905-sort-array-by-parity) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0999-available-captures-for-rook](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0999-available-captures-for-rook) |
+| [1380-lucky-numbers-in-a-matrix](https://github.com/suvarnamiriyala/DSA-learning/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1480-running-sum-of-1d-array](https://github.com/suvarnamiriyala/DSA-learning/tree/master/1480-running-sum-of-1d-array) |
 ## Matrix
 |  |
 | ------- |
 | [0999-available-captures-for-rook](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0999-available-captures-for-rook) |
+| [1380-lucky-numbers-in-a-matrix](https://github.com/suvarnamiriyala/DSA-learning/tree/master/1380-lucky-numbers-in-a-matrix) |
 ## Simulation
 |  |
 | ------- |
