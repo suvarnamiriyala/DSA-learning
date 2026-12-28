@@ -41,6 +41,7 @@
 | [0231-power-of-two](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0389-find-the-difference) |
+| [0832-flipping-an-image](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0832-flipping-an-image) |
 ## Hash Table
 |  |
 | ------- |
@@ -80,6 +81,7 @@
 | [0345-reverse-vowels-of-a-string](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0345-reverse-vowels-of-a-string) |
 | [0633-sum-of-square-numbers](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0633-sum-of-square-numbers) |
 | [0680-valid-palindrome-ii](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0680-valid-palindrome-ii) |
+| [0832-flipping-an-image](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0832-flipping-an-image) |
 | [0905-sort-array-by-parity](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0905-sort-array-by-parity) |
 | [0917-reverse-only-letters](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0917-reverse-only-letters) |
 ## Counting
@@ -104,6 +106,7 @@
 | [0303-range-sum-query-immutable](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0303-range-sum-query-immutable) |
 | [0560-subarray-sum-equals-k](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0560-subarray-sum-equals-k) |
 | [0566-reshape-the-matrix](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0566-reshape-the-matrix) |
+| [0832-flipping-an-image](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0832-flipping-an-image) |
 | [0905-sort-array-by-parity](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0905-sort-array-by-parity) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0999-available-captures-for-rook](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0999-available-captures-for-rook) |
@@ -113,12 +116,14 @@
 |  |
 | ------- |
 | [0566-reshape-the-matrix](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0566-reshape-the-matrix) |
+| [0832-flipping-an-image](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0832-flipping-an-image) |
 | [0999-available-captures-for-rook](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0999-available-captures-for-rook) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/suvarnamiriyala/DSA-learning/tree/master/1380-lucky-numbers-in-a-matrix) |
 ## Simulation
 |  |
 | ------- |
 | [0566-reshape-the-matrix](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0566-reshape-the-matrix) |
+| [0832-flipping-an-image](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0832-flipping-an-image) |
 | [0999-available-captures-for-rook](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0999-available-captures-for-rook) |
 ## Binary Search
 |  |
