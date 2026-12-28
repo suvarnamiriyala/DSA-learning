@@ -103,6 +103,7 @@
 | [0283-move-zeroes](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0303-range-sum-query-immutable) |
 | [0560-subarray-sum-equals-k](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0560-subarray-sum-equals-k) |
+| [0566-reshape-the-matrix](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0566-reshape-the-matrix) |
 | [0905-sort-array-by-parity](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0905-sort-array-by-parity) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0999-available-captures-for-rook](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0999-available-captures-for-rook) |
@@ -111,11 +112,13 @@
 ## Matrix
 |  |
 | ------- |
+| [0566-reshape-the-matrix](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0566-reshape-the-matrix) |
 | [0999-available-captures-for-rook](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0999-available-captures-for-rook) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/suvarnamiriyala/DSA-learning/tree/master/1380-lucky-numbers-in-a-matrix) |
 ## Simulation
 |  |
 | ------- |
+| [0566-reshape-the-matrix](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0566-reshape-the-matrix) |
 | [0999-available-captures-for-rook](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0999-available-captures-for-rook) |
 ## Binary Search
 |  |
