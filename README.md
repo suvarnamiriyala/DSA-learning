@@ -54,6 +54,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0560-subarray-sum-equals-k) |
 | [0771-jewels-and-stones](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0771-jewels-and-stones) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0974-subarray-sums-divisible-by-k) |
+| [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/suvarnamiriyala/DSA-learning/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 ## String
 |  |
 | ------- |
@@ -102,6 +103,7 @@
 | [0088-merge-sorted-array](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0088-merge-sorted-array) |
 | [0389-find-the-difference](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0389-find-the-difference) |
 | [0905-sort-array-by-parity](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0905-sort-array-by-parity) |
+| [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/suvarnamiriyala/DSA-learning/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 ## Array
 |  |
 | ------- |
@@ -125,6 +127,7 @@
 | [1380-lucky-numbers-in-a-matrix](https://github.com/suvarnamiriyala/DSA-learning/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1480-running-sum-of-1d-array](https://github.com/suvarnamiriyala/DSA-learning/tree/master/1480-running-sum-of-1d-array) |
 | [2574-left-and-right-sum-differences](https://github.com/suvarnamiriyala/DSA-learning/tree/master/2574-left-and-right-sum-differences) |
+| [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/suvarnamiriyala/DSA-learning/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 ## Matrix
 |  |
 | ------- |
@@ -164,6 +167,7 @@
 | [0011-container-with-most-water](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0011-container-with-most-water) |
 | [0409-longest-palindrome](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0409-longest-palindrome) |
 | [0680-valid-palindrome-ii](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0680-valid-palindrome-ii) |
+| [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/suvarnamiriyala/DSA-learning/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 ## String Matching
 |  |
 | ------- |
