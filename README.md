@@ -124,6 +124,7 @@
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/suvarnamiriyala/DSA-learning/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/suvarnamiriyala/DSA-learning/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1480-running-sum-of-1d-array](https://github.com/suvarnamiriyala/DSA-learning/tree/master/1480-running-sum-of-1d-array) |
+| [2574-left-and-right-sum-differences](https://github.com/suvarnamiriyala/DSA-learning/tree/master/2574-left-and-right-sum-differences) |
 ## Matrix
 |  |
 | ------- |
@@ -152,6 +153,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0560-subarray-sum-equals-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/suvarnamiriyala/DSA-learning/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1480-running-sum-of-1d-array](https://github.com/suvarnamiriyala/DSA-learning/tree/master/1480-running-sum-of-1d-array) |
+| [2574-left-and-right-sum-differences](https://github.com/suvarnamiriyala/DSA-learning/tree/master/2574-left-and-right-sum-differences) |
 ## Design
 |  |
 | ------- |
